@@ -6,6 +6,5 @@ MistWarp includes improved customisation, workflow enhancements, new addons, man
 
 Sites:
 
- - https://warp.mistium.com
- - https://docs.warp.mistium.com
- - https://packager.warp.mistium.com
+ - https://mistwarp.org
+ - https://mistwarp.org/docs
