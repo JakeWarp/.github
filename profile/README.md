@@ -1,10 +1,10 @@
-# MistWarp
+# JakeWarp
 
-MistWarp is a mod of Turbowarp made by [Mistium](https://mistium.com) intended for people who just want to squeeze that little bit more out of scratch.
+JakeWarp is a mod of [MistWarp](https://mistwarp.org) made by [Jake](https://hijake.xyz) intended for people who just want to squeeze that little bit more out of scratch.
 
-MistWarp includes improved customisation, workflow enhancements, new addons, many bug fixes for TurboWarp, improved vm speed, quality of life changes and much much more.
+I just forked MistWarp because I thought it would be funny
 
 Sites:
 
- - https://mistwarp.org
- - https://mistwarp.org/docs
+ - ~~https://jakewarp.org~~https://warp.hijake.xyz
+ - ~~https://jakewarp.org/docs~~https://warp.hijake.xyz/docs
