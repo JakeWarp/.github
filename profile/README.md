@@ -6,5 +6,5 @@ I just forked MistWarp because I thought it would be funny
 
 Sites:
 
- - ~~https://jakewarp.org~~https://warp.hijake.xyz
- - ~~https://jakewarp.org/docs~~https://warp.hijake.xyz/docs
+ - ~~https://jakewarp.org~~ https://warp.hijake.xyz
+ - ~~https://jakewarp.org/docs~~ https://warp.hijake.xyz/docs
